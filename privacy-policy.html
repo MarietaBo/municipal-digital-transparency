@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — YouTube Municipal Research</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --border: #cbd5e1;
+      --warn-bg: #fffbeb;
+      --warn-border: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 900px;
+      margin: 36px auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 40px 48px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+    nav {
+      font-size: 0.92rem;
+      margin-bottom: 22px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: 1.9rem; margin: 0 0 8px; }
+    .subtitle { color: var(--muted); font-size: 0.96rem; margin-bottom: 22px; }
+    h2 {
+      font-size: 1.22rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    p, li { font-size: 0.98rem; color: #1e293b; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .notice {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin: 18px 0;
+      font-size: 0.94rem;
+    }
+    .placeholder {
+      background: #fef3c7;
+      color: #92400e;
+      font-family: Consolas, monospace;
+      font-size: 0.88em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px dashed #d97706;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 0.93rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f5f9; font-weight: 700; }
+    footer {
+      margin-top: 34px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media print {
+      body { background: #ffffff; }
+      .container { margin: 0; border: none; box-shadow: none; padding: 12px 16px; max-width: 100%; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav>
+      <a href="index.html">Project Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <div class="subtitle">
+      <strong>Application Name:</strong> YouTube Municipal Research (<code>youtube_municipal_research</code>)<br />
+      <strong>Effective Date:</strong> 2026-12-01<br />
+      <strong>Project Operator / Institution:</strong> Marieta Hristova, Chief Assistant Professor, PhD; Department of Economic Sociology, University of National and World Economy (UNWE)<br />
+      <strong>Contact Email:</strong> <a href="mailto:marieta.hristova@unwe.bg">marieta.hristova@unwe.bg</a><br />
+      <strong>Canonical Public URL:</strong> <a href="https://marietabo.github.io/municipal-digital-transparency/privacy-policy.html">https://marietabo.github.io/municipal-digital-transparency/privacy-policy.html</a> (publication pending)
+    </div>
+
+    <div class="notice">
+      <strong>Scope Clarification (Non-User-Facing Local Research Software):</strong> This software is a locally executed, non-user-facing Python command-line academic research application requiring internet connectivity solely for permitted access to official municipal websites and YouTube Data API v3 requests. It is <strong>not</strong> a public web service, provides no public user accounts or registration, and does not request or process Google/YouTube OAuth end-user credentials.
+    </div>
+
+    <h2>1. Relationship to YouTube API Services &amp; Google Privacy Policy</h2>
+    <p>
+      This research software uses <strong>YouTube API Services</strong> (specifically the read-only endpoints of YouTube Data API v3) to retrieve strictly public institutional channel and video metadata. By using YouTube API Services, all processing of YouTube API data adheres to the:
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a></li>
+      <li><a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" target="_blank" rel="noopener noreferrer">YouTube API Services Terms of Service</a></li>
+      <li><a href="https://developers.google.com/youtube/terms/developer-policies" target="_blank" rel="noopener noreferrer">YouTube API Services Developer Policies</a></li>
+    </ul>
+
+    <h2>2. Categories of Data Accessed and Processed</h2>
+    <p>The application strictly separates independent public governance data from YouTube API data and collects only publicly available institutional information necessary for academic sociological research:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Data Category</th>
+          <th>Source</th>
+          <th>Examples of Fields Processed</th>
+          <th>Incidental Personal Data Clarification</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Layer A: Independent Public Governance Data</strong></td>
+          <td>Bulgarian National Statistical Institute (NSI) register &amp; official municipal / municipal council websites</td>
+          <td>Municipality names, EKATTE codes, NUTS1–NUTS3 codes, 31.12.2025 population counts, official website URLs, council meeting/document links, publicly linked social media URLs.</td>
+          <td>May incidentally contain names or public roles of mayors, councilors, or officials listed on public institutional pages. No private citizen profiling.</td>
+        </tr>
+        <tr>
+          <td><strong>Layer B: Public YouTube API Data (Non-Authorized Data)</strong></td>
+          <td>YouTube Data API v3 (<code>channels.list</code>, <code>playlistItems.list</code>, <code>videos.list</code>, <code>videoCategories.list</code>, opt-in <code>search.list</code>)</td>
+          <td>Public channel IDs, channel titles/descriptions, public video IDs, video titles/descriptions, publication timestamps (observation window <code>2025-01-01</code> to <code>2025-12-31</code>), durations, livestream flags, and aggregate public counts (views, likes, comments, subscribers) recorded at <code>extraction_datetime</code>.</td>
+          <td>Public institutional metadata (such as video titles or descriptions) may incidentally mention names of public figures or speakers. No OAuth tokens or viewer profiles.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      <strong>Notice Regarding Incidental Natural-Person Information:</strong> Public institutional metadata (such as video titles, descriptions, official website records, or municipal council rosters) may incidentally contain names or other publicly available information about natural persons acting in public or civic capacities. The project does <strong>not</strong> aim to collect, profile, or analyze individual users or private citizens.
+    </p>
+
+    <h2>3. Data Explicitly NOT Collected &amp; Website Hosting Notice</h2>
+    <ul>
+      <li><strong>No End-User Authentication or OAuth Data:</strong> The application operates solely with a local developer API key (<code>YOUTUBE_API_KEY</code>) for public metadata retrieval. No user accounts, passwords, OAuth refresh/access tokens, or private channel analytics are accessed. Revocation via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings</a> does not apply because no user authorization is requested; however, any public institutional channel representative may request correction or removal via the contact email above.</li>
+      <li><strong>No Comment Texts, Commenter Identities, or Individual User Analysis:</strong> Comment bodies, commenter usernames, commenter channel IDs, and individual subscriber identities are never retrieved or stored. Only the aggregate public integer <code>commentCount</code> (if collected after approval) is observed.</li>
+      <li><strong>No First-Party Tracking Scripts on This Static Site (Hosting Provider Notice):</strong> Because the software is a locally executed CLI tool (and this companion website consists solely of static informational pages), this informational website does <strong>not</strong> set first-party cookies or run any first-party tracking scripts, behavioral analytics, or advertising pixels. However, the external static hosting provider (such as GitHub Pages or institutional university web infrastructure) may process standard technical server and network access data (such as client IP addresses and HTTP request metadata) in accordance with its own privacy policy.</li>
+      <li><strong>No YouTube/Google Scraping &amp; No Media Downloads:</strong> The system never scrapes HTML from YouTube or Google Search (Policy III.E.6) and never downloads or caches audiovisual files (Policy III.E.1).</li>
+    </ul>
+
+    <h2>4. Purpose of Processing and Non-Commercial Academic Restriction</h2>
+    <p>All data is used strictly for peer-reviewed sociological and e-governance research examining institutional transparency, municipal council session broadcasting, and urban–rural digital communication patterns across all 265 Bulgarian municipalities and 265 municipal councils. Data is never used for advertising, marketing, individual user profiling, monetization, model training of generative AI systems, or commercial resale.</p>
+
+    <h2>5. Data Storage, Security, Refresh, and Retention Controls</h2>
+    <ul>
+      <li><strong>Credential Isolation:</strong> The project API key is stored locally in an ignored <code>.env</code> file excluded from version control and distribution archives, and is redacted automatically in application logs via <code>SecretMaskingFilter</code>.</li>
+      <li><strong>Local Storage &amp; Connectivity:</strong> The application runs locally on the authorized researcher's workstation (requiring internet connectivity only for permitted institutional website checks and authorized YouTube Data API v3 calls) and stores working records in an access-restricted SQLite database (<code>database/research.sqlite</code>), a bounded JSON response cache (<code>cache/api/</code>), and local analytical outputs (<code>runs/</code>).</li>
+      <li><strong>Implemented Deletion Mechanism vs. Operational Scheduling (30-Day Rule, Policy III.E.4):</strong> Raw YouTube descriptive metadata (including video titles, channel names, channel descriptions, video descriptions, and matched keyword snippets) is subject to a strict maximum retention limit of <strong>30 calendar days</strong>. The codebase implements and unit-tests a programmatic purge routine (<code>purge_expired_api_data()</code>, invoked via <code>python run_research.py --stage purge-expired-api [--dry-run] [--purge-exports]</code>) with a preventive <strong>25-day threshold</strong> across the API cache, SQLite tables, and mixed exports. <em>Operational note:</em> no OS-level background scheduler (cron or Windows Task Scheduler) is currently configured or tested; therefore, prior to activating Phase 5–6 collection, the researcher must configure and verify a scheduled weekly task (and execute periodic manual <code>--dry-run</code> checks) to guarantee retention deadlines are never exceeded.</li>
+      <li><strong>Conditional Statistical Metrics Retention (Policy III.L):</strong> Statistical metrics (<code>viewCount</code>, <code>likeCount</code>, <code>commentCount</code>, <code>subscriberCount</code>) and researcher-derived aggregate indicators are collected only after formal YouTube API Services <em>Analytics &amp; Reporting</em> authorization and, once authorized, may be retained strictly within the permitted <strong>36-calendar-month</strong> window (or deleted within 30 days if unapproved).</li>
+      <li><strong>Permanent Independent Layer A Records:</strong> Independently gathered municipal register data (NSI) and public website discovery logs contain no YouTube API Data and remain permanently archived under academic reproducibility standards.</li>
+    </ul>
+
+    <h2>6. Data Sharing &amp; Academic Publication</h2>
+    <p>Raw YouTube API datasets are never transferred to third parties or published in open repositories. Only authorized aggregated statistical results, methodological documentation, and (if explicitly permitted by YouTube API Services review) non-API institutional classifications and public identifiers compliant with Developer Policies are included in peer-reviewed publications.</p>
+
+    <h2>7. Inquiries, Corrections, and Deletion Requests</h2>
+    <p>
+      Municipal officials, institutional representatives, natural persons referenced incidentally in public institutional metadata, or platform compliance reviewers with questions or deletion/correction requests may contact:<br />
+      <strong>Research Contact:</strong> Marieta Hristova, Chief Assistant Professor, PhD; Department of Economic Sociology, University of National and World Economy (UNWE); <a href="mailto:marieta.hristova@unwe.bg">marieta.hristova@unwe.bg</a><br />
+      Verified removal requests are executed against local SQLite tables, cache files, and exports immediately.
+    </p>
+
+    <footer>
+      YouTube Municipal Research &mdash; Informational Compliance Document | Static Page (No First-Party Tracking Scripts; Hosting Provider Logs Subject to Host Policy)
+    </footer>
+  <p><strong>Research status:</strong> Independent academic research. No institutional or ethics approval reference has been supplied.</p>
+</main>
+</body>
+</html>
